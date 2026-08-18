@@ -1,0 +1,6 @@
+cat > firestore.indexes.json << 'EOF'
+{
+  "indexes": [],
+  "fieldOverrides": []
+}
+EOF
